@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 3</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-4 p-3">
+    <h1 class="mb-4">Photo Gallery</h1>
+    <div class="row row-cols-1 row-cols-md-3 g-3">
+      <div class="col"><img src="photo1.jpg" class="img-fluid rounded" alt="Daud overlooking the city lights at night"></div>
+      <div class="col"><img src="photo2.jpg" class="img-thumbnail" alt="Daud smiling in front of trees at night"></div>
+      <div class="col"><img src="photo3.jpg" class="img-fluid shadow" alt="Portrait of Daud at night"></div>
+    </div>
+
+    <div class="d-flex align-items-center gap-3 mt-4 mb-3">
+      <img src="profile.jpg" class="rounded-circle object-fit-cover" width="120" height="120" alt="Profile photo">
+      <div>
+        <h2 class="h4 mb-0">M. Daud Khan Babar</h2>
+        <p class="mb-0 text-body-secondary">BS Computer Science, Air University</p>
+      </div>
+    </div>
+
+    <h2 class="h4 mt-4">Spacing utilities</h2>
+    <div class="bg-light border m-2 p-3">m-2 and p-3 together</div>
+    <div class="bg-light border mt-3 mb-4 px-5 py-2">mt-3 mb-4 px-5 py-2</div>
+    <div class="bg-info-subtle border mx-auto w-75 p-2 text-center">mx-auto w-75 (centered)</div>
+    <div class="bg-warning-subtle border mt-2 mt-md-5 p-2">mt-2 on phones, mt-md-5 from md up</div>
+
+    <h2 class="h4 mt-4">Hide and show</h2>
+    <div class="d-none d-md-block bg-success text-white p-2 mb-2">d-none d-md-block: visible from 768 px and up</div>
+    <div class="d-md-none bg-danger text-white p-2 mb-4">d-md-none: visible only on phones</div>
+
+    <h2 class="h4">Borders, corners, shadow and width</h2>
+    <div class="border border-3 border-primary rounded-3 shadow-sm w-50 p-3 mb-3">border, border-3, rounded-3, shadow-sm, w-50</div>
+    <div class="border rounded-3 shadow-sm w-75 p-3">border, rounded-3, shadow-sm, w-75</div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

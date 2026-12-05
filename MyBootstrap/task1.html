@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 1</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-4">
+    <h1 class="mb-4">Task 1: Setup, Containers and Grid <small class="text-body-secondary fs-5">by M. Daud Khan Babar</small></h1>
+
+    <!-- Section A: three equal columns (stack on phones) -->
+    <h2 class="h4">Section A: three equal columns</h2>
+    <div class="row g-3 mb-3">
+      <div class="col-12 col-md-4 order-md-3"><div class="p-3 border bg-light">Box 1 (order-md-3)</div></div>
+      <div class="col-12 col-md-4 order-md-2"><div class="p-3 border bg-light">Box 2 (order-md-2)</div></div>
+      <div class="col-12 col-md-4 order-md-1"><div class="p-3 border bg-light">Box 3 (order-md-1)</div></div>
+    </div>
+    <div class="row g-3 mb-4">
+      <div class="col-12 col-md-4"><div class="p-3 border bg-light">col-md-4</div></div>
+      <div class="col-12 col-md-4 offset-md-4"><div class="p-3 border bg-light">col-md-4 offset-md-4</div></div>
+    </div>
+
+    <!-- Section B: four boxes, 1 / 2 / 4 per row -->
+    <h2 class="h4">Section B: four boxes (1 per row, 2 from sm, 4 from lg)</h2>
+    <div class="row g-3 mb-4">
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 border bg-primary-subtle">Box 1</div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 border bg-success-subtle">Box 2</div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 border bg-warning-subtle">Box 3</div></div>
+      <div class="col-12 col-sm-6 col-lg-3"><div class="p-3 border bg-danger-subtle">Box 4</div></div>
+    </div>
+
+    <!-- Section C: 8 + 4 with a nested row -->
+    <h2 class="h4">Section C: 8 + 4 columns with a nested row</h2>
+    <div class="row g-3">
+      <div class="col-sm-8">
+        <div class="p-3 border bg-light">
+          Level 1: col-sm-8
+          <div class="row g-3 mt-1">
+            <div class="col-6"><div class="p-2 border bg-white">Level 2: col-6</div></div>
+            <div class="col-6"><div class="p-2 border bg-white">Level 2: col-6</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-sm-4"><div class="p-3 border bg-light">Level 1: col-sm-4</div></div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

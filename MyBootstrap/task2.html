@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 2</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-4">
+    <div class="d-flex justify-content-between align-items-start">
+      <h1 class="display-4">About Me</h1>
+      <button id="toggle" class="btn btn-outline-secondary">Switch theme</button>
+    </div>
+    <p class="lead">I am M. Daud Khan Babar, a BS Computer Science student at Air University, Islamabad.</p>
+
+    <h2>Who I am</h2>
+    <h3>Study</h3>
+    <h4>Registration No. 2603012</h4>
+    <h5>Class BS-CSev-F26-I-A</h5>
+    <h3 class="h5">An h3 styled as h5</h3>
+    <p>I like <mark>programming</mark>, <small>networking (small print)</small> and <del>boring</del> hands-on projects.</p>
+    <blockquote class="blockquote">
+      <p>Learn something new every day.</p>
+      <footer class="blockquote-footer">M. Daud Khan Babar in <cite title="My motto">My motto</cite></footer>
+    </blockquote>
+
+    <h2 class="mt-4">Text utilities</h2>
+    <p class="text-center">text-center: centered text</p>
+    <p class="text-uppercase">text-uppercase: capital letters</p>
+    <p class="fw-bold">fw-bold: bold weight</p>
+    <p class="fst-italic">fst-italic: italic style</p>
+    <p class="fs-3">fs-3: bigger font size</p>
+    <p class="text-decoration-underline">text-decoration-underline</p>
+    <p class="text-end">text-end: right aligned text</p>
+    <p class="font-monospace">font-monospace: code-like text</p>
+    <p class="text-truncate w-25 border">text-truncate cuts long text and adds three dots at the end</p>
+
+    <div class="row">
+      <div class="col-md-6">
+        <h5>My skills</h5>
+        <ul class="list-unstyled">
+          <li>C++ (Programming Fundamentals)</li>
+          <li>HTML, CSS and Bootstrap</li>
+          <li>Git and GitHub</li>
+          <li>Cisco Packet Tracer</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <h5>My hobbies</h5>
+        <ul class="list-inline">
+          <li class="list-inline-item">Late night walks</li>
+          <li class="list-inline-item">Swimming</li>
+          <li class="list-inline-item">Chess</li>
+          <li class="list-inline-item">Socializing</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2 class="mt-3">Colors</h2>
+    <div class="row g-2 mb-3">
+      <div class="col-6 col-md-3"><div class="p-3 bg-primary text-white">bg-primary</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-secondary text-white">bg-secondary</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-success text-white">bg-success</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-danger text-white">bg-danger</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-warning text-dark">bg-warning</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-info text-dark">bg-info</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-light text-dark border">bg-light</div></div>
+      <div class="col-6 col-md-3"><div class="p-3 bg-dark text-white">bg-dark</div></div>
+    </div>
+    <div class="row g-2">
+      <div class="col-md-6"><div class="p-3 text-bg-success">text-bg-success</div></div>
+      <div class="col-md-6"><div class="p-3 bg-primary-subtle text-primary-emphasis">bg-primary-subtle</div></div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>
+  document.getElementById("toggle").addEventListener("click", function () {
+    const html = document.documentElement;
+    const now = html.getAttribute("data-bs-theme");
+    html.setAttribute("data-bs-theme", now === "dark" ? "light" : "dark");
+  });
+  </script>
+</body>
+</html>

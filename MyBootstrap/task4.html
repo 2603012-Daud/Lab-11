@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task 4</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-4">
+    <h1 class="mb-4">Class Timetable and Notices</h1>
+
+    <div class="table-responsive">
+      <table class="table table-striped table-hover table-bordered">
+        <caption>My weekly classes, BSCS-I-A (Shift-II)</caption>
+        <thead>
+          <tr><th scope="col">Day</th><th scope="col">Course</th><th scope="col">Code</th><th scope="col">Type</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Tuesday</td><td>Applied Physics Lab</td><td>PH111L</td><td>Lab</td></tr>
+          <tr><td>Wednesday</td><td>Programming Fundamentals Lab</td><td>CS111L</td><td>Lab</td></tr>
+          <tr class="table-warning"><td>Friday</td><td>ICT Lab</td><td>CS181L</td><td>Lab</td></tr>
+          <tr><td>Mon to Fri</td><td>Programming Fundamentals</td><td>CS111</td><td>Theory</td></tr>
+          <tr><td>Mon to Fri</td><td>Applications of ICT</td><td>CS181</td><td>Theory</td></tr>
+          <tr><td>Mon to Fri</td><td>Foundational Maths</td><td>MA114</td><td>Theory</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="h4 mt-4">Buttons</h2>
+    <div class="mb-3">
+      <button type="button" class="btn btn-primary">Primary</button>
+      <button type="button" class="btn btn-secondary">Secondary</button>
+      <button type="button" class="btn btn-success">Success</button>
+      <button type="button" class="btn btn-danger">Danger</button>
+      <button type="button" class="btn btn-warning">Warning</button>
+      <button type="button" class="btn btn-info">Info</button>
+      <button type="button" class="btn btn-light">Light</button>
+      <button type="button" class="btn btn-dark">Dark</button>
+    </div>
+    <div class="mb-3">
+      <button type="button" class="btn btn-outline-primary">Outline</button>
+      <button type="button" class="btn btn-primary btn-lg">Large</button>
+      <button type="button" class="btn btn-primary btn-sm">Small</button>
+      <button type="button" class="btn btn-primary" disabled>Disabled</button>
+    </div>
+    <div class="d-grid gap-2 mb-4">
+      <button type="button" class="btn btn-success">Full-width button</button>
+    </div>
+
+    <h2 class="h4">Button group and badge</h2>
+    <div class="btn-group mb-3" role="group" aria-label="Days">
+      <button type="button" class="btn btn-primary">Tue</button>
+      <button type="button" class="btn btn-primary">Wed</button>
+      <button type="button" class="btn btn-primary">Fri</button>
+    </div>
+    <h3>Notices <span class="badge text-bg-secondary">4 new</span></h3>
+
+    <div class="alert alert-success" role="alert">Well done! Lab 10 was submitted.</div>
+    <div class="alert alert-info" role="alert">Lab 11 is about <a href="#" class="alert-link">Bootstrap</a>.</div>
+    <div class="alert alert-warning" role="alert">
+      <h4 class="alert-heading">Careful!</h4>
+      <p class="mb-0">Save your work and push it to GitHub.</p>
+    </div>
+    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+      <strong>Error:</strong> a missing image shows a broken icon. Click the X to close me.
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
